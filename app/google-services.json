@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642121582098",
+    "project_id": "dailynotes-3d393",
+    "storage_bucket": "dailynotes-3d393.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642121582098:android:b23e844a65ff9063e4facb",
+        "android_client_info": {
+          "package_name": "com.example.dailynotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk4ALZW6ZKZ3M7uaGYrdEgt4Hz6lF2VLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
